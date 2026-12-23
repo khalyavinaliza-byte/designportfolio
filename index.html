@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f8">
+<meta name="description" content="Лиза Халявина — визуальный дизайнер. Дизайн соцсетей, маркетплейсов, обложек YouTube, AI-визуалы и монтаж видео.">
+<title>Лиза Халявина — Visual Designer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header shell">
+<a class="wordmark" href="#home" aria-label="Лиза Халявина — главная"><span class="brand-mark" aria-hidden="true">✳</span><span>liza<br>khalyavina</span></a>
+<nav class="nav" aria-label="Навигация"><a href="#work" data-nav="work">Работы</a><a href="#about" data-nav="about">Обо мне</a><a href="#contact" data-nav="contact">Контакты</a></nav>
+<a class="nav-cta" href="https://t.me/liza_khh" target="_blank" rel="noopener">Обсудим проект</a>
+</header>
+<main id="home-page">
+<section class="hero shell" id="home">
+<div class="hero-content">
+<p class="hero-label">Елизавета Халявина <span class="mini-divider"></span> Портфолио</p>
+<h1>Visual <span class="accent">designer<span class="period">.</span></span></h1>
+<div class="hero-bottom"><p>Дизайнер и контент-креатор. Создаю визуальные истории для брендов, медиа и digital-проектов.</p><a class="text-link" href="#work">Смотреть работы <span class="link-dot" aria-hidden="true"></span></a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<span class="hero-orbit"></span>
+<div class="hero-sheet hero-sheet-one"><img src="assets/cases/artist-practice.webp" alt=""></div>
+<div class="hero-sheet hero-sheet-two"><img src="assets/cases/media-heart.webp" alt=""></div>
+<div class="hero-sheet hero-sheet-three"><img src="assets/cases/youtube-vlog.webp" alt=""></div>
+<img class="paper-star" src="assets/cases/red-star.webp" alt="">
+</div>
+</section>
+<section class="work shell" id="work">
+<div class="section-heading"><h2>Избранные работы<span class="period">.</span></h2><p>Выберите направление, чтобы открыть кейс</p></div>
+<div id="cases" class="case-grid"></div>
+</section>
+<section class="about shell" id="about">
+<div class="about-photo"><img src="assets/poster-0.webp" alt="Елизавета Халявина" loading="lazy"><span>Елизавета Халявина</span></div>
+<div class="about-text"><p class="small-label">Обо мне</p><h2>От идеи до<br>финального <span>кадра.</span></h2><p>Работаю на стыке графического дизайна, контента и маркетинга. Мне важно, чтобы визуал не только выглядел интересно, но и решал задачу: передавал настроение, объяснял смысл и формировал образ бренда.</p><p>Люблю экспериментировать с типографикой, композицией и AI-инструментами, сохраняя баланс между выразительностью и ясностью.</p><div class="tools-list" aria-label="Инструменты"><span>Figma</span><span>Photoshop</span><span>Illustrator</span><span>Final Cut Pro</span><span>CapCut</span><span>AI tools</span></div></div>
+</section>
+<section class="contact shell" id="contact">
+<div><p class="small-label">На связи</p><h2>Let's create<span class="period">.</span></h2><p>Обсудим вашу идею и найдём визуальное решение.</p></div>
+<div class="contact-links"><a href="https://t.me/liza_khh" target="_blank" rel="noopener"><span>Telegram</span><strong>@liza_khh</strong></a><a href="mailto:khalyavina.liza@gmail.com"><span>Email</span><strong>khalyavina.liza@gmail.com</strong></a><a href="https://instagram.com/khalyavina_liza" target="_blank" rel="noopener"><span>Instagram</span><strong>@khalyavina_liza</strong></a><button class="copy-btn" id="copy-email" type="button">Скопировать email</button><span id="copy-status" role="status"></span></div>
+</section>
+</main>
+<main id="case-page" class="case-page shell" hidden></main>
+<footer class="shell site-footer"><span>© Elizaveta Khalyavina, 2026</span><div><a href="https://sites.google.com/view/khalyavinaportfolio" target="_blank" rel="noopener">Архив контента</a><a href="https://sites.google.com/view/presentationslkhalyavina/" target="_blank" rel="noopener">Архив дизайна</a></div><a href="#home">На главную</a></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр работы"><div class="lightbox-top"><span id="lightbox-title"></span><button type="button" id="lightbox-close">Закрыть ×</button></div><div class="lightbox-body"><button type="button" class="lightbox-nav" id="lightbox-prev" aria-label="Предыдущая работа">‹</button><img id="lightbox-img" alt=""><button class="lightbox-nav" id="lightbox-next" type="button" aria-label="Следующая работа">›</button></div><div id="lightbox-count"></div></dialog>
+<script src="app.js" defer></script>
+</body></html>
